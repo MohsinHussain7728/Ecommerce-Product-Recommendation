@@ -1,6 +1,5 @@
 # E-commerce Product Recommendation System
 
-🔗 **Live demo:** https://ecommerce-recommendation-system-apj4an7nnakhnxzpqwl3ti.streamlit.app/
 
 A recommendation engine built for an e-commerce use case (Amazon-style), covering the core approaches used by real recommendation teams: popularity baseline → collaborative filtering → content-based → hybrid → proper evaluation.
 
